@@ -1,0 +1,15 @@
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/bin/Debug/net8.0/Ejercicio37
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/bin/Debug/net8.0/Ejercicio37.deps.json
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/bin/Debug/net8.0/Ejercicio37.runtimeconfig.json
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/bin/Debug/net8.0/Ejercicio37.dll
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/bin/Debug/net8.0/Ejercicio37.pdb
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.GeneratedMSBuildEditorConfig.editorconfig
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.AssemblyInfoInputs.cache
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.AssemblyInfo.cs
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.csproj.CoreCompileInputs.cache
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.sourcelink.json
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.dll
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/refint/Ejercicio37.dll
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.pdb
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/Ejercicio37.genruntimeconfig.cache
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio37/obj/Debug/net8.0/ref/Ejercicio37.dll

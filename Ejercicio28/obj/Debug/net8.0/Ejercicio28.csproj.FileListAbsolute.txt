@@ -1,0 +1,15 @@
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/bin/Debug/net8.0/Ejercicio28
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/bin/Debug/net8.0/Ejercicio28.deps.json
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/bin/Debug/net8.0/Ejercicio28.runtimeconfig.json
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/bin/Debug/net8.0/Ejercicio28.dll
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/bin/Debug/net8.0/Ejercicio28.pdb
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.GeneratedMSBuildEditorConfig.editorconfig
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.AssemblyInfoInputs.cache
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.AssemblyInfo.cs
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.csproj.CoreCompileInputs.cache
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.sourcelink.json
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.dll
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/refint/Ejercicio28.dll
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.pdb
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/Ejercicio28.genruntimeconfig.cache
+/home/pc-vostro-3400/Documentos/personal/universidad/estructura_lab/Taller-3-de-POO/Ejercicio28/obj/Debug/net8.0/ref/Ejercicio28.dll
